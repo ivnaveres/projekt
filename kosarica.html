@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noir Elegance — Košarica</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">NOIR<span>ELEGANCE</span></div>
+  <nav class="nav">
+    <a href="index.html">Početna</a>
+    <a href="kolekcija.html">Kolekcija</a>
+    <a href="lokacija.html">Lokacija</a>
+    <a href="shop.html">Shop</a>
+  </nav>
+  <a href="kosarica.html" class="cart-icon active" aria-label="Košarica">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+      <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+    </svg>
+    <span class="cart-count" id="cartCount">0</span>
+  </a>
+  <button class="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<section class="section">
+  <h2 style="text-align:center; margin-bottom:40px;">KOŠARICA</h2>
+  <div id="cartContent" class="cart-container">
+    <!-- Cart items loaded by JS -->
+  </div>
+  <div class="cart-total-box" id="cartTotalBox" style="display:none;">
+    <div class="cart-total-row">
+      <span>Ukupno:</span>
+      <span id="cartTotal" class="cart-total-price">0,00 €</span>
+    </div>
+    <button class="btn-gold" style="width:100%; margin-top:16px;" onclick="alert('Hvala na narudžbi!')">Naruči</button>
+    <button class="btn-clear" onclick="clearCart()">Isprazni košaricu</button>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-copy">noirelegance</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
